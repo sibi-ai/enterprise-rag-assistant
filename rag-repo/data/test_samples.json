@@ -1,0 +1,17 @@
+[
+  {
+    "question": "How much does the Pro plan cost?",
+    "ground_truth_answer": "The Pro plan costs $49/month.",
+    "relevant_doc_ids": ["Product FAQ_chunk_0"]
+  },
+  {
+    "question": "What is the refund policy?",
+    "ground_truth_answer": "We offer a 14-day money-back guarantee.",
+    "relevant_doc_ids": ["Refund Policy_chunk_0"]
+  },
+  {
+    "question": "How do I install the SDK?",
+    "ground_truth_answer": "Run pip install exampleai and set EXAMPLE_API_KEY.",
+    "relevant_doc_ids": ["Getting Started Guide_chunk_0"]
+  }
+]
